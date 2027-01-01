@@ -1,8 +1,10 @@
 # Українізатор Esoteric Ebb
 
+![Esoteric Ebb](https://necro-raccoon.github.io/img/esoteric-ebb-wide.jpg)
+
 Найгірший клірик у місті розслідує вибух чайної крамниці напередодні перших виборів. Кубик d20, політика й голоси в голові.
 
-## [Завантажити 2.2](https://github.com/Necro-raccoon/necro-raccoon.github.io/releases/download/esoteric-ebb-2.2/UA_esoteric_ebb_2.2.zip) (36 МБ)
+## [Завантажити 2.2](https://github.com/enot-tereveni/esoteric-ebb-ua/releases/latest/download/UA_esoteric_ebb.zip) (36 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/esoteric-ebb.html).
 
