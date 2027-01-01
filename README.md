@@ -4,7 +4,7 @@
 
 Найгірший клірик у місті розслідує вибух чайної крамниці напередодні перших виборів. Кубик d20, політика й голоси в голові.
 
-## [Завантажити 2.2](https://github.com/enot-tereveni/esoteric-ebb-ua/releases/latest/download/UA_esoteric_ebb.zip) (36 МБ)
+## [Завантажити 2.3](https://github.com/enot-tereveni/esoteric-ebb-ua/releases/latest/download/UA_esoteric_ebb.zip) (36 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/esoteric-ebb.html).
 
@@ -23,7 +23,7 @@
 
 Linux і Steam Deck: у режимі робочого столу запустіть `Install_UA_Linux.sh` із того самого архіву.
 
-Прибрати переклад: `Видалити.bat`.
+Прибрати переклад: `Видалити.bat`, на Linux — `Uninstall_UA_Linux.sh`.
 
 Перший запуск після встановлення триває хвилину-дві: готуються шрифти. Антивірус може насторожитися на winhttp.dll, це звичайний файл BepInEx.
 
