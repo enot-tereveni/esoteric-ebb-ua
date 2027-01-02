@@ -4,7 +4,7 @@
 
 Найгірший клірик у місті розслідує вибух чайної крамниці напередодні перших виборів. Кубик d20, політика й голоси в голові.
 
-## [Завантажити 2.3](https://github.com/enot-tereveni/esoteric-ebb-ua/releases/latest/download/UA_esoteric_ebb.zip) (36 МБ)
+## [Завантажити 2.4](https://github.com/enot-tereveni/esoteric-ebb-ua/releases/latest/download/UA_esoteric_ebb.zip) (36 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/esoteric-ebb.html).
 
